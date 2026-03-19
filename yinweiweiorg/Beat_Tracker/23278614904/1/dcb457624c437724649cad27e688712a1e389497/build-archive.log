@@ -1,0 +1,71 @@
+Command line invocation:
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild archive -workspace ./Beat_Tracker.xcworkspace -scheme Beat_Tracker -configuration Release -destination generic/platform=iOS -archivePath /Users/runner/work/Beat_Tracker/Beat_Tracker/build.xcarchive
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (6 targets)
+    Target 'Beat_Tracker' in project 'Beat_Tracker'
+        ➜ Implicit dependency on target 'Pods-Beat_Tracker' in project 'Pods' via file 'Pods_Beat_Tracker.framework' in build phase 'Link Binary'
+        ➜ Implicit dependency on target 'PurchasingKit' in project 'Pods' via options '-framework PurchasingKit' in build setting 'OTHER_LDFLAGS'
+    Target 'Pods-Beat_Tracker' in project 'Pods'
+        ➜ Explicit dependency on target 'PurchasingKit' in project 'Pods'
+        ➜ Explicit dependency on target 'UMAPM' in project 'Pods'
+        ➜ Explicit dependency on target 'UMCommon' in project 'Pods'
+        ➜ Explicit dependency on target 'UMDevice' in project 'Pods'
+    Target 'PurchasingKit' in project 'Pods'
+        ➜ Explicit dependency on target 'UMAPM' in project 'Pods'
+        ➜ Explicit dependency on target 'UMCommon' in project 'Pods'
+        ➜ Explicit dependency on target 'UMDevice' in project 'Pods'
+    Target 'UMAPM' in project 'Pods'
+        ➜ Explicit dependency on target 'UMCommon' in project 'Pods'
+    Target 'UMCommon' in project 'Pods'
+        ➜ Explicit dependency on target 'UMDevice' in project 'Pods'
+    Target 'UMDevice' in project 'Pods' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -arch arm64 -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -arch arm64 -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -x objective-c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/runner/work/Beat_Tracker/Beat_Tracker/Beat_Tracker/Resources/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/libtool -V
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: e9fb3b844f54809a1a4d01269357edd5
+Build description path: /Users/runner/Library/Developer/Xcode/DerivedData/Beat_Tracker-cssjwdxxrusybndeclgunictwxkh/Build/Intermediates.noindex/ArchiveIntermediates/Beat_Tracker/IntermediateBuildFilesPath/XCBuildData/e9fb3b844f54809a1a4d01269357edd5.xcbuilddata
+note: Disabling previews because SWIFT_VERSION is set and SWIFT_OPTIMIZATION_LEVEL=-O, expected -Onone (in target 'PurchasingKit' from project 'Pods')
+note: Disabling previews because SWIFT_VERSION is set and SWIFT_OPTIMIZATION_LEVEL=-O, expected -Onone (in target 'Pods-Beat_Tracker' from project 'Pods')
+/Users/runner/work/Beat_Tracker/Beat_Tracker/Beat_Tracker.xcodeproj: error: Provisioning profile "appstore-6760533415-20260319033627819" doesn't support the HealthKit capability.  (in target 'Beat_Tracker' from project 'Beat_Tracker')
+/Users/runner/work/Beat_Tracker/Beat_Tracker/Beat_Tracker.xcodeproj: error: Provisioning profile "appstore-6760533415-20260319033627819" doesn't include the com.apple.developer.healthkit and com.apple.developer.healthkit.access entitlements. Profile qualification is using entitlement definitions that may be out of date. Connect to network to update. (in target 'Beat_Tracker' from project 'Beat_Tracker')
+note: Disabling previews because SWIFT_VERSION is set and SWIFT_OPTIMIZATION_LEVEL=-O, expected -Onone (in target 'Beat_Tracker' from project 'Beat_Tracker')
+warning: Traditional headermap style is no longer supported; please migrate to using separate headermaps and set 'ALWAYS_SEARCH_USER_PATHS' to NO. (in target 'Beat_Tracker' from project 'Beat_Tracker')
+note: Disabling previews because SWIFT_VERSION is set and SWIFT_OPTIMIZATION_LEVEL=-O, expected -Onone (in target 'UMDevice' from project 'Pods')
+note: Disabling previews because SWIFT_VERSION is set and SWIFT_OPTIMIZATION_LEVEL=-O, expected -Onone (in target 'UMCommon' from project 'Pods')
+note: Disabling previews because SWIFT_VERSION is set and SWIFT_OPTIMIZATION_LEVEL=-O, expected -Onone (in target 'UMAPM' from project 'Pods')
+** ARCHIVE FAILED **
+
+
+The following build commands failed:
+	Archiving workspace Beat_Tracker with scheme Beat_Tracker
+(1 failure)
